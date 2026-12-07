@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.5.3"
+  version: "1.5.4"
 
 package:
   name: pvxs
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/epics-base/pvxs/archive/refs/tags/${{ version }}.tar.gz
-  sha256: a3f4790ed24137d8b71eababf63d1a380a75a264528c5ea6c0418e12b1f89a50
+  sha256: 11bf09452cba3a694c7baa1942ad2ffce29253cfc5e0335e0e460fa52c66a6d7
   patches:
     - 0001-Add-environment-variable-for-softIocPVX.dbd.patch
     - if: win
